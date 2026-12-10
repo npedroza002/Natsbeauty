@@ -22,11 +22,12 @@ html {
 /* Colores del estilo para mi dearrollo */
 :root{
 --rosa:#F7DAEC;
+--fuerte:#FF7ABA;
 --crema:#f4f4bc;
 --verde:#aaf2bb;
 --azul:#4E4EFC;
 --claro:#796FF7;
---negro:#48484A;
+--negro:#000000;
 --vino:#730928;
 
 }
@@ -276,6 +277,68 @@ button {
 
 .carousel-dot.active {
   background:rgba(23, 22, 22, 0.2);
+}
+
+/* sección de productos natsbeauty */
+
+section { padding:
+.7rem 0; }
+
+
+section { padding: 4rem 0; }
+.section-productosnatsbeauty{ 
+  text-align: center; 
+  max-width: 1800px; 
+  margin-bottom: 0rem; 
+  padding: 1rem 2rem;
+}
+.section-productosnatsbeauty h2 { 
+  font-size: clamp(1.8rem, 4vw, 2.5rem); 
+  margin-top: 0rem; 
+  margin-bottom: 3px;
+  color:var(--vino);
+}
+
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  padding: 0.75rem;
+  margin-bottom: 2.5rem;
+  background: #ffffff;
+  border: 1px solid rgba(0, 55, 96, 0.12);
+  border-radius: 0px;
+  box-shadow: 0 10px 28px rgba(0, 55, 96, 0.06);
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--vino);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover {
+  background: var(--fuerte);
+}
+
+
+.category-pill.is-active {
+  background: var(--rosa);
+  color: var(--negro);
 }
 
 /* FOOTER */
